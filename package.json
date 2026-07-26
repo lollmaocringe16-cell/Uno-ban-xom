@@ -1,0 +1,16 @@
+{
+  "name": "uno-ban-xom-server",
+  "version": "1.0.0",
+  "description": "Server multiplayer cho game UNO Ban Xom",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.17.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
